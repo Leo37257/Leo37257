@@ -15,7 +15,7 @@ machine learning systems, and I like results that can be traced back to the data
 | [NLP_AI_news_sentiment](https://github.com/Leo37257/NLP_AI_news_sentiment) | Which industries does AI news cover, and how positively? BERTopic on 115K articles (topic coherence 0.163 → 0.228 NPMI against TF-IDF + K-Means) and a fine-tuned RoBERTa sentiment model (82.3% test accuracy). | BERTopic, RoBERTa, spaCy, PyTorch |
 | [ads-rag-bot](https://github.com/Leo37257/ads-rag-bot) | Answers questions about the UChicago MS-ADS program from its website, with citations ([live demo](https://ads-rag-bot-ehpw26px7np6vtec973m8y.streamlit.app/)). Hybrid search (BGE + FAISS and BM25) with a cross-encoder rerank. Tested on 23 held-out questions as well as the 15 it was tuned on: Hit@6 falls from 1.00 to 0.70, and the reranker drops passages that hybrid search had found. | FAISS, BM25, fastembed, Streamlit, OpenAI |
 | [us-natural-gas-demand-forecasting](https://github.com/Leo37257/us-natural-gas-demand-forecasting) | Re-tests a course project's model ranking with rolling-origin cross-validation. The model that won the single holdout drops to second. | R, forecast |
-| [nyc-yellow-taxi-analytics](https://github.com/Leo37257/nyc-yellow-taxi-analytics) | 58.9M taxi trips joined with hourly weather on GCP Dataproc, then fare regression (RMSE 3.667 → 2.141) and tip-rate classification. | PySpark, Spark MLlib, GCP Dataproc |
+| [nyc-yellow-taxi-analytics](https://github.com/Leo37257/nyc-yellow-taxi-analytics) | Team lead. 58.9M taxi trips joined with hourly weather on GCP Dataproc, then fare regression (RMSE 3.667 → 2.141) and tip-rate classification. | PySpark, Spark MLlib, GCP Dataproc |
 
 #### Experience
 
